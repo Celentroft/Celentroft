@@ -1,22 +1,19 @@
 <div align="center">
 
-<a href="mailto:scarlxrd_1337@proton.me"><img src="assets/hero.svg" width="100%" alt="Nathan, 18, developer in Nancy, France (Python and TypeScript). Looking for an internship, apprenticeship or freelance work."></a>
+<a href="mailto:scarlxrd_1337@proton.me"><img src="assets/header.svg" width="100%" alt="Nathan, 18, Nancy, France. I build tools people can actually run, in Python and TypeScript. Open to internships, apprenticeships and freelance. Email me."></a>
 
-<img src="assets/stats.svg" width="100%" alt="Published an open-source tool on PyPI. 792 lines merged into Open-Pokko. 16 stars on AutoMM. Speaks French, English, Russian, German.">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="My own open-source tool published on PyPI. 792 lines merged into Open-Pokko. 16 stars on AutoMM."></picture>
 
-<a href="https://github.com/Celentroft/apiharvest"><img src="assets/apiharvest.svg" width="100%" alt="Best work: apiharvest. Browse any website, get its API back as a typed Python client and an OpenAPI spec."></a>
+<a href="https://github.com/Celentroft/apiharvest"><img src="assets/apiharvest.svg" width="100%" alt="Best work: apiharvest. Browse a website, get its API back: a typed Python client and an OpenAPI spec."></a>
 
-<p>
-<a href="https://github.com/open-pokko/open-pokko/pull/10"><img src="assets/openpokko.svg" width="49%" alt="Open-Pokko: I built the Arena, where AI models duel blind."></a>
-<a href="https://github.com/Celentroft/purity"><img src="assets/purity.svg" width="49%" alt="Purity: Discord bot for moderation, anti-raid, logs, tickets, backups."></a>
-<a href="https://celentroft-website.vercel.app"><img src="assets/portfolio.svg" width="49%" alt="Portfolio site with live GitHub data and a terminal."></a>
-<a href="https://github.com/Celentroft/AutoMm-bot"><img src="assets/automm.svg" width="49%" alt="AutoMM: middleman bot for trades."></a>
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/also-dark.svg"><img src="assets/also-light.svg" width="100%" alt="Also built"></picture>
+<a href="https://github.com/open-pokko/open-pokko/pull/10"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/openpokko-dark.svg"><img src="assets/openpokko-light.svg" width="100%" alt="Open-Pokko: The Arena: two AI models answer blind, you vote, an Elo board ranks them."></picture></a>
+<a href="https://github.com/Celentroft/purity"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/purity-dark.svg"><img src="assets/purity-light.svg" width="100%" alt="Purity: Discord bot: moderation, anti-raid, logs, tickets, backups."></picture></a>
+<a href="https://celentroft-website.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-dark.svg"><img src="assets/portfolio-light.svg" width="100%" alt="Portfolio: Live GitHub data and a terminal you can type in."></picture></a>
+<a href="https://github.com/Celentroft/AutoMm-bot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/automm-dark.svg"><img src="assets/automm-light.svg" width="100%" alt="AutoMM: Guides a trade between buyer and seller."></picture></a>
 
-<img src="assets/stack.svg" width="100%" alt="Python, TypeScript, JavaScript, React, Next.js, Node.js, Tailwind, MongoDB, MySQL, SQLite, Git, GitHub Actions. Learning Rust.">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/toolbox-dark.svg"><img src="assets/toolbox-light.svg" width="100%" alt="Toolbox: Python, TypeScript, JavaScript, React, Next.js, Node.js, Tailwind, MongoDB, MySQL, SQLite, Git, GitHub Actions. Learning Rust. I speak French, English, Russian and German."></picture>
 
-<a href="mailto:scarlxrd_1337@proton.me"><img src="assets/contact.svg" width="100%" alt="Got a spot for me? scarlxrd_1337@proton.me"></a>
-
-<a href="https://celentroft-website.vercel.app"><b>Portfolio</b></a> &nbsp;·&nbsp; <a href="mailto:scarlxrd_1337@proton.me"><b>Email</b></a>
+<a href="mailto:scarlxrd_1337@proton.me"><img src="assets/footer.svg" width="100%" alt="Got a spot for me? I have already delivered paid client work. scarlxrd_1337@proton.me"></a>
 
 </div>
