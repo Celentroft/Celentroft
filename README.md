@@ -1,64 +1,22 @@
-# Hi, I'm Nathan — Software Developer
+<div align="center">
 
-**18 · Nancy, France · known as Celentroft**
+<a href="mailto:scarlxrd_1337@proton.me"><img src="assets/hero.svg" width="100%" alt="Nathan, 18, developer in Nancy, France (Python and TypeScript). Looking for an internship, apprenticeship or freelance work."></a>
 
-I build developer tools, Discord bots and web applications, mostly in Python and TypeScript.
+<img src="assets/stats.svg" width="100%" alt="Published an open-source tool on PyPI. 792 lines merged into Open-Pokko. 16 stars on AutoMM. Speaks French, English, Russian, German.">
 
-**Open to internships, apprenticeships (*alternance*) and freelance projects.**
+<a href="https://github.com/Celentroft/apiharvest"><img src="assets/apiharvest.svg" width="100%" alt="Best work: apiharvest. Browse any website, get its API back as a typed Python client and an OpenAPI spec."></a>
 
-[Portfolio](https://celentroft-website.vercel.app) · [Email](mailto:scarlxrd_1337@proton.me)
+<p>
+<a href="https://github.com/open-pokko/open-pokko/pull/10"><img src="assets/openpokko.svg" width="49%" alt="Open-Pokko: I built the Arena, where AI models duel blind."></a>
+<a href="https://github.com/Celentroft/purity"><img src="assets/purity.svg" width="49%" alt="Purity: Discord bot for moderation, anti-raid, logs, tickets, backups."></a>
+<a href="https://celentroft-website.vercel.app"><img src="assets/portfolio.svg" width="49%" alt="Portfolio site with live GitHub data and a terminal."></a>
+<a href="https://github.com/Celentroft/AutoMm-bot"><img src="assets/automm.svg" width="49%" alt="AutoMM: middleman bot for trades."></a>
+</p>
 
----
+<img src="assets/stack.svg" width="100%" alt="Python, TypeScript, JavaScript, React, Next.js, Node.js, Tailwind, MongoDB, MySQL, SQLite, Git, GitHub Actions. Learning Rust.">
 
-## Featured work
+<a href="mailto:scarlxrd_1337@proton.me"><img src="assets/contact.svg" width="100%" alt="Got a spot for me? scarlxrd_1337@proton.me"></a>
 
-### [apiharvest](https://github.com/Celentroft/apiharvest) — reverse-engineer a web API by browsing the site
-`Python` · `OpenAPI 3.1` · `GitHub Actions` · [PyPI](https://pypi.org/project/apiharvest/) · MIT
+<a href="https://celentroft-website.vercel.app"><b>Portfolio</b></a> &nbsp;·&nbsp; <a href="mailto:scarlxrd_1337@proton.me"><b>Email</b></a>
 
-- Turns captured browser traffic into routes, typed schemas, authentication, pagination and call chains.
-- Generates a Python client that is checked against the live site, plus an OpenAPI spec or a readable report.
-- Runs locally and deterministically: no LLM, no account, captures stay on the user's machine.
-
-### [Open-Pokko](https://github.com/open-pokko/open-pokko) — open-source contribution
-`TypeScript` · `Node.js` · self-hosted AI agents
-
-- Built the [Arena](https://github.com/open-pokko/open-pokko/pull/10): side-by-side and blind model comparison, with an Elo leaderboard and speed metrics.
-- Added a per-agent model choice across providers, with automatic fallback. Merged upstream (17 files, about 800 lines added).
-
-### [Purity](https://github.com/Celentroft/purity) — all-in-one Discord bot
-`Python` · `discord.py`
-
-- Moderation, anti-raid, logging, tickets, voice channel management and server backups.
-
-### [Portfolio website](https://celentroft-website.vercel.app) ([source](https://github.com/Celentroft/celentroft-website))
-`Next.js 16` · `React 19` · `TypeScript` · `Tailwind CSS v4` · `Framer Motion`
-
-- Live GitHub and Discord data fetched server-side, interactive terminal, command palette, accessibility support.
-
-### Tools for Discord marketplaces
-- [AutoMM](https://github.com/Celentroft/AutoMm-bot): middleman bot that guides a trade between buyer and seller.
-- [Slot bot](https://github.com/Celentroft/slot-bot): subscriptions, permissions and ping quotas for seller slots.
-
-## Freelance
-
-I have delivered paid work for clients. If you need a bot, an automation tool or a web app, [email me](mailto:scarlxrd_1337@proton.me).
-
-## Skills
-
-**Languages and frameworks**
-
-[![Languages and frameworks](https://skillicons.dev/icons?i=py,ts,js,nodejs,react,nextjs,tailwind,html,css,scss)](https://skillicons.dev)
-
-**Databases**
-
-[![Databases](https://skillicons.dev/icons?i=mongodb,mysql,sqlite)](https://skillicons.dev)
-
-**Tools**
-
-[![Tools](https://skillicons.dev/icons?i=git,github,githubactions)](https://skillicons.dev)
-
-**Currently learning:** Rust
-
-## Spoken languages
-
-French · English · Russian · German
+</div>
